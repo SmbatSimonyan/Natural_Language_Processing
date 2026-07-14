@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Python Cache
+.pytest_cache/
+.cache/
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Environment Variables
+.env
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
+
+# Kaggle API
+kaggle.json
+
+# Saved Models
+models/
+checkpoints/
+*.pkl
+*.joblib
+
+# Google Colab
+/content/
+
+# Jupyter Runtime
+*.nbconvert.ipynb
